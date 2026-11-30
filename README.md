@@ -215,6 +215,11 @@ Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) ![GitHub 
 > 👨‍🎓 **Boyu Gou, Zanming Huang, Yuting Ning** · 📧 **Yu Su, Huan Sun** · 🏛️ **OSU, Amazon AGI** \
 > 📊 **Dataset**: Complex Task
 
+[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503) [![[code]](https://img.shields.io/github/stars/apple/ml-over-searching)](https://github.com/apple/ml-over-searching)
+
+> 👨‍🎓 **Roy Xie** · 📧 **Bhuwan Dhingra** · 🏛️ **Apple, Duke University** \
+> 📊 **Dataset**: OverSearchQA (Single-Turn & Multi-Turn QA)
+
 ### 📚 Perspective and Survey
 [Agentic Information Retrieval](https://arxiv.org/pdf/2410.09713)
 
